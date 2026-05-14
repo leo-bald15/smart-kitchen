@@ -1,0 +1,5 @@
+[
+  {"id":"d1","name":"Quesadillas de Flor","description":"Squash blossom quesadillas","ingredients":["tortillas","flor de calabaza","queso","epazote"],"cost_per_serving":38,"prep_time":30,"region":"national"},
+  {"id":"d2","name":"Caldo de Res","description":"Beef broth with vegetables","ingredients":["carne","papa","zanahoria","ajo"],"cost_per_serving":42,"prep_time":90,"region":"national"},
+  {"id":"d3","name":"Enchiladas Verdes","description":"Green enchiladas with chicken","ingredients":["tortillas","pollo","salsa verde","crema"],"cost_per_serving":48,"prep_time":40,"region":"national"}
+]

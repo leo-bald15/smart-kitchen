@@ -1,0 +1,5 @@
+[
+  {"id":"b1","name":"Huevos Rancheros","description":"Tortillas with fried eggs and salsa","ingredients":["huevos","tortillas","frijoles","salsa"],"cost_per_serving":25,"prep_time":20,"region":"national"},
+  {"id":"b2","name":"Chilaquiles Verdes","description":"Fried tortilla chips with green salsa","ingredients":["tortillas","salsa verde","queso","cebolla"],"cost_per_serving":30,"prep_time":25,"region":"national"},
+  {"id":"b3","name":"Avena","description":"Oatmeal with fruits","ingredients":["avena","leche","platano","fresas"],"cost_per_serving":18,"prep_time":10,"region":"national"}
+]

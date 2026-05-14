@@ -1,0 +1,5 @@
+[
+  {"id":"s1","name":"Guacamole","description":"Avocado dip with chips","ingredients":["aguacate","tomate","cebolla","limón"],"cost_per_serving":28,"prep_time":10,"region":"national"},
+  {"id":"s2","name":"Elote en Vaso","description":"Corn with mayo and cheese","ingredients":["elote","mayonesa","queso cotija","chile"],"cost_per_serving":18,"prep_time":15,"region":"national"},
+  {"id":"s3","name":"Molletes","description":"Open-faced sandwich","ingredients":["pan","frijoles","queso","jalapeño"],"cost_per_serving":32,"prep_time":20,"region":"national"}
+]
